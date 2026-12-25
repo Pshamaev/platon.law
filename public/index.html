@@ -86,7 +86,12 @@
         .area a { display: inline-block; margin-top: 10px; font-size: 15px; color: var(--brass-deep); }
         .area-wide { grid-column: 1 / -1; background: var(--night); border-top-color: var(--brass); display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 40px; }
         .area-wide h3 { color: #fff; }
-        .area-wide p { color: #C3CAD5; }
+        .area-wide p { color: #C3CAD5; grid-column: 2; grid-row: 1 / span 2; }
+        .area-wide { grid-template-rows: auto 1fr; row-gap: 20px; }
+        .cert { display: flex; align-items: center; gap: 16px; }
+        .cert img { width: 80px; height: 80px; flex: none; }
+        .area-wide .cert { align-self: start; }
+        .area-wide .cert a { margin-top: 0; color: #E9DCC3; }
 
         .steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; list-style: none; }
         .steps li { padding-top: 16px; border-top: 1px solid var(--rule); font-size: 15px; color: #2A3446; }
@@ -152,6 +157,8 @@
             .proof .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
             .areas, .work, .ind-list, .about .wrap, .contact-grid, .area-wide { grid-template-columns: 1fr; }
             .area-wide { gap: 8px; }
+            .area-wide p { grid-column: auto; grid-row: auto; }
+            .cert { margin-top: 12px; }
             .steps { grid-template-columns: 1fr 1fr; }
             .about .wrap { gap: 24px; }
             .closing .wrap { flex-direction: column; align-items: flex-start; gap: 24px; }
@@ -213,7 +220,7 @@
                 <div class="area"><h3>Asylum country conditions research</h3><p>Country conditions reports and expert testimony for cases from Russia and the former Soviet states, including indigenous and minority communities.</p></div>
                 <div class="area"><h3>Russian and post-Soviet legal research</h3><p>Statutes, court practice and comparative analysis, with sources in the original and in translation.</p></div>
                 <div class="area"><h3>Expert opinion letters</h3><p>Independent experts matched to the field of the petitioner. Letters are written and signed by the experts themselves.</p><a href="#contact" data-service="expert-letters">Request expert letters</a></div>
-                <div class="area area-wide"><h3>AI systems for legal practices</h3><p>I set up AI assistants for law firms around their own templates, knowledge base and routine work: intake document review, letter drafts, exhibit indexes, draft checks against the evidence. Staff training follows a program I wrote on building an AI work system for legal practice, including privacy-conscious configurations and workflows designed around each firm's data-handling requirements.</p></div>
+                <div class="area area-wide"><h3>AI systems for legal practices</h3><p>I set up AI assistants for law firms around their own templates, knowledge base and routine work: intake document review, letter drafts, exhibit indexes, draft checks against the evidence. Staff training follows a program I wrote on building an AI work system for legal practice, including privacy-conscious configurations and workflows designed around each firm's data-handling requirements.</p><div class="cert"><img src="nebius-ai-leader-badge.png" alt="Nebius AI Leader Certification badge, Nebius Academy" width="200" height="200"><a href="https://www.credly.com/badges/1a499313-625f-4a29-804a-2d9579be30f6/public_url" target="_blank" rel="noopener">Nebius AI Leader Certification, Nebius Academy, 2026.</a></div></div>
             </div>
         </div>
     </section>
